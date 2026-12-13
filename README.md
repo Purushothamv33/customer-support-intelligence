@@ -1,4 +1,4 @@
-# 007 — Customer Support Intelligence
+# 007 — Customer Support Intelligence 
 
 An interactive Python-based customer support analytics platform that tracks ticket performance, SLA compliance, customer satisfaction, resolution times, and predicts SLA breaches using Machine Learning.
 
