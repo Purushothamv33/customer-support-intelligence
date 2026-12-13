@@ -1,0 +1,501 @@
+ticket_id,created_at,channel,category,priority,customer_tier,agent_team,first_response_hours,resolution_hours,sla_hours,sla_breached,reopened,csat_score
+TCK-1000,2026-01-02 18:24,Social Media,Technical,High,Standard,Billing Desk,1.71,3.81,8,False,False,
+TCK-1001,2026-01-03 04:02,Chat,Technical,High,Premium,Tier 1 Support,0.18,6.07,8,False,False,2
+TCK-1002,2026-01-03 10:50,Email,Account Access,Medium,Premium,Tier 2 Support,0.56,5.54,24,False,False,
+TCK-1003,2026-01-04 07:15,Email,Shipping,High,Standard,Tech Specialists,0.1,5.13,8,False,False,
+TCK-1004,2026-01-05 15:22,Phone,Technical,Low,Standard,Tier 2 Support,9.47,41.23,72,False,False,4
+TCK-1005,2026-01-06 22:33,Social Media,Technical,Low,Standard,Tech Specialists,0.37,81.08,72,True,False,3
+TCK-1006,2026-01-06 23:32,Email,Refund,Low,Enterprise,Billing Desk,11.82,61.12,72,False,True,5
+TCK-1007,2026-01-07 12:02,Email,Billing,Medium,Enterprise,Tier 1 Support,0.96,17.85,24,False,False,5
+TCK-1008,2026-01-08 04:43,Chat,Technical,Low,Enterprise,Tier 2 Support,6.1,44.11,72,False,False,
+TCK-1009,2026-01-08 08:44,Email,Shipping,Urgent,Standard,Billing Desk,0.66,3.94,4,False,False,3
+TCK-1010,2026-01-08 13:30,Social Media,Billing,Medium,Standard,Tech Specialists,1.86,7.6,24,False,False,3
+TCK-1011,2026-01-08 14:14,Email,Billing,Medium,Standard,Tier 2 Support,1.09,18.53,24,False,False,5
+TCK-1012,2026-01-09 06:40,Email,Billing,Low,Standard,Tier 1 Support,3.53,26.19,72,False,False,4
+TCK-1013,2026-01-09 08:36,Web Form,Refund,Medium,Standard,Tier 2 Support,0.73,23.85,24,False,False,
+TCK-1014,2026-01-11 06:17,Email,Billing,Low,Standard,Tier 1 Support,4.18,73.67,72,True,True,2
+TCK-1015,2026-01-11 15:01,Email,Billing,High,Enterprise,Billing Desk,0.1,5.61,8,False,False,
+TCK-1016,2026-01-12 13:15,Email,Billing,Low,Standard,Tier 2 Support,0.26,29.93,72,False,False,
+TCK-1017,2026-01-13 09:48,Email,Billing,Medium,Standard,Billing Desk,0.21,16.76,24,False,False,3
+TCK-1018,2026-01-13 11:00,Email,Shipping,Medium,Premium,Tech Specialists,0.34,3.4,24,False,True,2
+TCK-1019,2026-01-14 20:34,Email,Technical,Low,Standard,Tier 2 Support,1.05,55.68,72,False,False,4
+TCK-1020,2026-01-15 14:04,Email,Account Access,Medium,Premium,Tier 2 Support,3.44,8.38,24,False,False,4
+TCK-1021,2026-01-15 21:55,Email,Account Access,Medium,Premium,Billing Desk,7.12,9.58,24,False,False,5
+TCK-1022,2026-01-15 22:55,Chat,Product Question,Medium,Premium,Billing Desk,0.4,11.54,24,False,False,
+TCK-1023,2026-01-20 09:57,Phone,Billing,High,Premium,Tech Specialists,0.1,4.64,8,False,False,
+TCK-1024,2026-01-22 06:01,Chat,Product Question,Medium,Standard,Tier 1 Support,0.44,6.03,24,False,False,4
+TCK-1025,2026-01-22 15:07,Email,Account Access,High,Premium,Tier 2 Support,1.14,3.55,8,False,False,
+TCK-1026,2026-01-23 12:36,Chat,Billing,High,Standard,Tier 1 Support,1.7,7.42,8,False,False,5
+TCK-1027,2026-01-23 14:48,Social Media,Product Question,Low,Standard,Tech Specialists,2.02,18.2,72,False,False,
+TCK-1028,2026-01-26 10:08,Social Media,Product Question,Medium,Standard,Tier 2 Support,0.93,8.13,24,False,False,4
+TCK-1029,2026-01-27 08:56,Email,Technical,Medium,Standard,Tier 2 Support,1.73,30.17,24,True,False,
+TCK-1030,2026-01-27 09:23,Email,Refund,Medium,Premium,Tier 1 Support,2.42,13.4,24,False,False,
+TCK-1031,2026-01-27 22:18,Email,Technical,Medium,Standard,Tier 1 Support,1.53,27.27,24,True,False,
+TCK-1032,2026-01-28 13:10,Email,Account Access,Medium,Standard,Billing Desk,0.1,17.51,24,False,False,
+TCK-1033,2026-01-29 02:25,Chat,Refund,Low,Standard,Tier 1 Support,14.98,25.73,72,False,False,3
+TCK-1034,2026-01-29 02:52,Chat,Technical,Low,Premium,Tier 1 Support,1.92,70.26,72,False,False,
+TCK-1035,2026-01-29 14:52,Email,Product Question,Medium,Standard,Tech Specialists,1.18,5.16,24,False,False,5
+TCK-1036,2026-01-30 04:29,Chat,Technical,Medium,Premium,Billing Desk,0.18,17.77,24,False,False,
+TCK-1037,2026-01-30 17:17,Chat,Product Question,Medium,Premium,Tier 1 Support,0.11,6.71,24,False,False,5
+TCK-1038,2026-01-30 23:39,Email,Account Access,Medium,Standard,Tier 1 Support,0.13,10.9,24,False,False,4
+TCK-1039,2026-01-31 03:48,Social Media,Billing,Medium,Premium,Tech Specialists,1.42,25.65,24,True,False,2
+TCK-1040,2026-01-31 06:42,Email,Technical,Medium,Standard,Billing Desk,0.12,11.89,24,False,False,5
+TCK-1041,2026-01-31 16:21,Web Form,Technical,Medium,Standard,Tier 2 Support,6.02,11.17,24,False,False,
+TCK-1042,2026-02-01 08:39,Email,Billing,Medium,Premium,Tier 1 Support,1.25,9.35,24,False,False,
+TCK-1043,2026-02-01 10:58,Social Media,Billing,Medium,Enterprise,Tier 1 Support,1.21,31.07,24,True,False,
+TCK-1044,2026-02-01 12:47,Web Form,Technical,Medium,Standard,Tier 1 Support,3.57,20.47,24,False,False,3
+TCK-1045,2026-02-02 02:21,Web Form,Billing,High,Standard,Billing Desk,0.59,5.93,8,False,False,
+TCK-1046,2026-02-02 09:02,Social Media,Billing,High,Standard,Tier 1 Support,0.2,6.01,8,False,False,5
+TCK-1047,2026-02-04 10:23,Phone,Shipping,Medium,Standard,Tier 1 Support,2.09,12.08,24,False,False,5
+TCK-1048,2026-02-05 06:19,Chat,Shipping,Medium,Premium,Billing Desk,0.1,13.85,24,False,False,
+TCK-1049,2026-02-05 08:17,Phone,Shipping,High,Premium,Tech Specialists,0.12,15.96,8,True,False,3
+TCK-1050,2026-02-05 21:03,Email,Technical,Medium,Premium,Billing Desk,1.69,39.29,24,True,False,3
+TCK-1051,2026-02-06 03:44,Chat,Product Question,Low,Standard,Tier 2 Support,0.1,13.24,72,False,False,2
+TCK-1052,2026-02-06 08:16,Chat,Account Access,High,Premium,Tier 2 Support,0.76,5.06,8,False,False,3
+TCK-1053,2026-02-07 20:55,Social Media,Billing,Low,Premium,Tier 2 Support,7.67,22.29,72,False,False,
+TCK-1054,2026-02-08 03:19,Chat,Billing,Low,Premium,Tier 1 Support,17.06,19.42,72,False,False,4
+TCK-1055,2026-02-08 14:55,Chat,Shipping,Medium,Standard,Tier 2 Support,2.89,21.93,24,False,False,4
+TCK-1056,2026-02-09 07:06,Chat,Billing,Medium,Standard,Tier 2 Support,0.43,21.24,24,False,False,5
+TCK-1057,2026-02-09 14:02,Email,Account Access,Urgent,Standard,Tier 2 Support,0.2,3.03,4,False,False,4
+TCK-1058,2026-02-09 14:12,Email,Refund,Low,Standard,Tech Specialists,1.21,30.3,72,False,False,
+TCK-1059,2026-02-10 13:41,Chat,Billing,Medium,Standard,Tech Specialists,0.65,10.39,24,False,False,
+TCK-1060,2026-02-10 21:04,Chat,Billing,Low,Standard,Tier 1 Support,4.31,60.54,72,False,False,
+TCK-1061,2026-02-11 05:02,Email,Refund,Medium,Premium,Tier 1 Support,3.63,26.05,24,True,False,
+TCK-1062,2026-02-12 01:14,Chat,Account Access,Urgent,Standard,Tier 1 Support,0.21,2.11,4,False,False,4
+TCK-1063,2026-02-12 11:35,Chat,Billing,Urgent,Premium,Tier 1 Support,0.1,1.74,4,False,False,
+TCK-1064,2026-02-12 15:53,Email,Product Question,Medium,Standard,Tier 1 Support,0.64,10.61,24,False,False,2
+TCK-1065,2026-02-13 06:19,Chat,Product Question,Medium,Premium,Tier 1 Support,1.42,16.38,24,False,False,4
+TCK-1066,2026-02-13 15:24,Phone,Account Access,Urgent,Standard,Billing Desk,0.12,1.23,4,False,False,
+TCK-1067,2026-02-13 21:31,Email,Shipping,Medium,Standard,Tier 2 Support,0.85,18.48,24,False,False,3
+TCK-1068,2026-02-14 00:40,Web Form,Technical,Low,Premium,Tech Specialists,6.74,50.15,72,False,False,
+TCK-1069,2026-02-16 12:54,Web Form,Billing,Medium,Enterprise,Tier 1 Support,0.55,20.01,24,False,False,
+TCK-1070,2026-02-16 13:15,Chat,Account Access,Medium,Standard,Tier 1 Support,1.25,17.41,24,False,False,
+TCK-1071,2026-02-16 16:40,Email,Technical,Urgent,Standard,Tier 2 Support,0.34,2.96,4,False,False,4
+TCK-1072,2026-02-16 16:52,Chat,Shipping,Low,Premium,Tier 1 Support,7.15,22.95,72,False,False,4
+TCK-1073,2026-02-16 17:35,Social Media,Product Question,Medium,Premium,Tier 1 Support,0.96,7.93,24,False,False,
+TCK-1074,2026-02-17 00:58,Phone,Billing,Low,Standard,Tech Specialists,3.19,42.97,72,False,False,4
+TCK-1075,2026-02-17 22:01,Social Media,Account Access,Medium,Standard,Tier 1 Support,0.79,9.21,24,False,True,4
+TCK-1076,2026-02-18 03:02,Chat,Technical,Medium,Standard,Tier 1 Support,0.86,18.44,24,False,False,
+TCK-1077,2026-02-19 08:28,Chat,Product Question,High,Enterprise,Tier 2 Support,1.21,1.21,8,False,False,
+TCK-1078,2026-02-20 10:46,Email,Technical,High,Standard,Tier 2 Support,0.65,17.82,8,True,False,
+TCK-1079,2026-02-20 11:06,Phone,Account Access,Low,Standard,Tier 2 Support,14.66,32.89,72,False,False,3
+TCK-1080,2026-02-20 17:16,Email,Account Access,Medium,Enterprise,Tier 1 Support,1.11,14.13,24,False,False,3
+TCK-1081,2026-02-21 01:02,Phone,Technical,Medium,Standard,Billing Desk,0.1,32.46,24,True,False,4
+TCK-1082,2026-02-21 09:04,Social Media,Shipping,Low,Standard,Tier 1 Support,0.4,61.6,72,False,False,4
+TCK-1083,2026-02-23 12:13,Email,Shipping,Low,Standard,Tier 2 Support,0.15,31.93,72,False,False,5
+TCK-1084,2026-02-23 14:51,Chat,Account Access,Low,Standard,Billing Desk,4.01,23.41,72,False,False,3
+TCK-1085,2026-02-23 16:53,Email,Product Question,High,Standard,Tech Specialists,0.79,2.38,8,False,False,5
+TCK-1086,2026-02-24 19:32,Phone,Refund,Medium,Standard,Tier 1 Support,0.47,71.48,24,True,False,2
+TCK-1087,2026-02-25 00:30,Email,Technical,Low,Premium,Tier 2 Support,4.88,62.41,72,False,False,4
+TCK-1088,2026-02-25 06:26,Web Form,Account Access,Medium,Premium,Tier 1 Support,3.19,9.54,24,False,False,5
+TCK-1089,2026-02-25 08:22,Email,Billing,High,Standard,Tier 1 Support,0.79,8.88,8,True,False,2
+TCK-1090,2026-02-25 14:26,Web Form,Product Question,Low,Standard,Tier 1 Support,2.13,16.45,72,False,True,
+TCK-1091,2026-02-26 19:22,Social Media,Account Access,Medium,Standard,Billing Desk,0.8,19.29,24,False,False,4
+TCK-1092,2026-02-28 00:50,Chat,Technical,Medium,Enterprise,Tier 1 Support,0.45,15.91,24,False,True,
+TCK-1093,2026-02-28 08:04,Phone,Billing,Low,Standard,Billing Desk,2.6,45.11,72,False,False,4
+TCK-1094,2026-02-28 20:46,Phone,Product Question,Medium,Premium,Tier 1 Support,1.82,16.28,24,False,False,5
+TCK-1095,2026-03-01 16:42,Web Form,Technical,Medium,Standard,Tech Specialists,1.25,19.98,24,False,False,5
+TCK-1096,2026-03-01 18:12,Email,Shipping,Medium,Premium,Billing Desk,1.42,16.07,24,False,False,5
+TCK-1097,2026-03-02 04:10,Chat,Billing,Medium,Standard,Tier 1 Support,6.86,16.88,24,False,False,3
+TCK-1098,2026-03-02 10:17,Email,Refund,High,Premium,Tier 1 Support,2.64,9.13,8,True,False,
+TCK-1099,2026-03-02 18:56,Chat,Billing,Low,Standard,Tier 1 Support,1.93,33.33,72,False,False,
+TCK-1100,2026-03-04 16:17,Email,Billing,Low,Enterprise,Tech Specialists,1.15,20.0,72,False,False,5
+TCK-1101,2026-03-05 02:15,Chat,Product Question,High,Standard,Tier 1 Support,7.73,8.41,8,True,False,3
+TCK-1102,2026-03-06 19:33,Chat,Refund,Medium,Premium,Tier 2 Support,0.23,15.6,24,False,False,
+TCK-1103,2026-03-07 09:54,Chat,Billing,Low,Premium,Tier 2 Support,4.51,22.75,72,False,False,4
+TCK-1104,2026-03-08 12:36,Chat,Technical,Urgent,Enterprise,Billing Desk,0.84,3.03,4,False,False,5
+TCK-1105,2026-03-08 13:39,Phone,Shipping,Medium,Standard,Tier 2 Support,0.1,22.74,24,False,False,
+TCK-1106,2026-03-09 02:08,Phone,Product Question,Medium,Standard,Tier 2 Support,5.79,10.25,24,False,False,5
+TCK-1107,2026-03-09 09:17,Chat,Technical,Medium,Standard,Tech Specialists,1.17,21.62,24,False,False,
+TCK-1108,2026-03-09 12:17,Chat,Account Access,High,Standard,Tier 1 Support,1.06,4.49,8,False,False,3
+TCK-1109,2026-03-13 10:57,Web Form,Shipping,Medium,Standard,Billing Desk,0.33,19.93,24,False,False,4
+TCK-1110,2026-03-16 09:33,Email,Shipping,Medium,Enterprise,Tier 1 Support,6.18,11.76,24,False,False,4
+TCK-1111,2026-03-17 13:27,Email,Product Question,Medium,Enterprise,Tier 2 Support,3.37,5.72,24,False,False,
+TCK-1112,2026-03-17 16:05,Email,Account Access,Urgent,Standard,Tech Specialists,0.49,2.6,4,False,False,5
+TCK-1113,2026-03-18 11:24,Phone,Billing,Medium,Premium,Billing Desk,0.72,20.75,24,False,False,
+TCK-1114,2026-03-18 15:52,Chat,Refund,Medium,Premium,Billing Desk,2.15,11.7,24,False,False,
+TCK-1115,2026-03-19 11:15,Phone,Product Question,High,Enterprise,Tier 1 Support,1.23,2.5,8,False,False,
+TCK-1116,2026-03-19 21:38,Phone,Product Question,High,Standard,Tier 2 Support,3.4,3.4,8,False,False,3
+TCK-1117,2026-03-20 17:45,Email,Billing,High,Standard,Tier 1 Support,0.13,15.66,8,True,False,2
+TCK-1118,2026-03-21 12:13,Web Form,Billing,Medium,Premium,Tier 2 Support,1.21,5.32,24,False,False,4
+TCK-1119,2026-03-21 18:32,Phone,Shipping,High,Standard,Tier 2 Support,0.25,6.73,8,False,False,5
+TCK-1120,2026-03-22 05:50,Email,Billing,Low,Standard,Tier 1 Support,1.28,23.26,72,False,False,
+TCK-1121,2026-03-23 05:02,Chat,Refund,Medium,Enterprise,Tier 1 Support,5.55,13.95,24,False,False,3
+TCK-1122,2026-03-23 17:53,Email,Technical,Low,Enterprise,Tier 1 Support,0.42,46.75,72,False,False,
+TCK-1123,2026-03-25 10:06,Email,Shipping,Low,Enterprise,Tier 1 Support,6.35,33.43,72,False,False,5
+TCK-1124,2026-03-27 05:40,Email,Product Question,High,Premium,Tier 1 Support,3.27,3.4,8,False,False,4
+TCK-1125,2026-03-28 23:01,Web Form,Technical,Medium,Standard,Tech Specialists,0.1,16.85,24,False,False,5
+TCK-1126,2026-03-29 09:35,Chat,Technical,Low,Standard,Tier 2 Support,1.09,38.2,72,False,False,
+TCK-1127,2026-03-29 18:05,Chat,Account Access,Medium,Standard,Tier 1 Support,0.84,6.09,24,False,False,5
+TCK-1128,2026-03-30 12:49,Phone,Account Access,Medium,Standard,Billing Desk,0.25,13.92,24,False,False,5
+TCK-1129,2026-03-30 21:40,Chat,Technical,Medium,Standard,Billing Desk,0.15,29.47,24,True,False,
+TCK-1130,2026-04-01 15:45,Web Form,Account Access,Urgent,Premium,Tier 1 Support,0.14,3.68,4,False,False,4
+TCK-1131,2026-04-02 20:34,Phone,Refund,Medium,Standard,Tier 1 Support,0.39,10.92,24,False,False,4
+TCK-1132,2026-04-03 02:10,Chat,Technical,Low,Premium,Tier 1 Support,4.46,74.13,72,True,False,3
+TCK-1133,2026-04-03 03:51,Chat,Billing,Low,Standard,Tier 1 Support,4.43,58.56,72,False,False,4
+TCK-1134,2026-04-03 06:45,Web Form,Technical,Urgent,Standard,Billing Desk,0.58,2.83,4,False,False,5
+TCK-1135,2026-04-04 00:08,Phone,Technical,Medium,Standard,Tech Specialists,5.49,16.87,24,False,False,4
+TCK-1136,2026-04-04 09:49,Web Form,Billing,Medium,Standard,Tier 1 Support,0.17,15.94,24,False,False,
+TCK-1137,2026-04-04 15:37,Email,Billing,Low,Premium,Billing Desk,2.67,82.47,72,True,False,5
+TCK-1138,2026-04-04 16:49,Social Media,Shipping,Urgent,Standard,Tier 1 Support,0.3,9.41,4,True,False,2
+TCK-1139,2026-04-05 18:11,Chat,Technical,Low,Standard,Tier 2 Support,11.42,22.98,72,False,False,4
+TCK-1140,2026-04-06 09:16,Email,Refund,Low,Premium,Billing Desk,0.92,143.76,72,True,False,3
+TCK-1141,2026-04-06 21:09,Chat,Technical,High,Standard,Tier 1 Support,1.36,7.15,8,False,False,4
+TCK-1142,2026-04-07 00:19,Phone,Billing,Urgent,Standard,Tier 1 Support,0.1,5.6,4,True,False,2
+TCK-1143,2026-04-07 12:31,Email,Product Question,Low,Standard,Tier 2 Support,0.35,30.09,72,False,False,4
+TCK-1144,2026-04-07 21:00,Chat,Product Question,High,Standard,Tech Specialists,0.95,1.84,8,False,False,4
+TCK-1145,2026-04-08 18:24,Social Media,Technical,Medium,Premium,Tier 1 Support,1.86,31.46,24,True,False,
+TCK-1146,2026-04-09 03:39,Email,Billing,Low,Standard,Tier 1 Support,12.68,41.16,72,False,False,
+TCK-1147,2026-04-09 17:54,Chat,Billing,Medium,Standard,Tier 1 Support,0.22,21.56,24,False,False,5
+TCK-1148,2026-04-10 11:59,Chat,Account Access,Medium,Standard,Tier 2 Support,0.87,9.78,24,False,False,4
+TCK-1149,2026-04-10 21:32,Email,Technical,Medium,Standard,Tier 2 Support,4.78,32.38,24,True,False,3
+TCK-1150,2026-04-11 05:10,Web Form,Technical,Urgent,Standard,Billing Desk,0.43,4.66,4,True,False,
+TCK-1151,2026-04-11 09:41,Phone,Billing,Low,Premium,Billing Desk,5.73,33.38,72,False,False,4
+TCK-1152,2026-04-11 15:01,Email,Account Access,Medium,Standard,Tech Specialists,0.22,12.84,24,False,False,4
+TCK-1153,2026-04-12 05:10,Web Form,Refund,High,Premium,Billing Desk,0.1,10.13,8,True,False,4
+TCK-1154,2026-04-12 21:12,Social Media,Shipping,High,Standard,Tier 1 Support,0.66,11.01,8,True,True,2
+TCK-1155,2026-04-13 18:52,Email,Account Access,Low,Standard,Tier 2 Support,1.45,16.82,72,False,False,5
+TCK-1156,2026-04-14 05:09,Social Media,Billing,High,Standard,Tier 1 Support,1.09,4.5,8,False,False,
+TCK-1157,2026-04-14 08:06,Email,Technical,Low,Premium,Tier 1 Support,6.51,50.19,72,False,False,
+TCK-1158,2026-04-15 00:26,Web Form,Technical,Medium,Premium,Tech Specialists,4.97,12.71,24,False,False,4
+TCK-1159,2026-04-15 11:23,Phone,Product Question,Low,Standard,Billing Desk,10.26,30.77,72,False,False,5
+TCK-1160,2026-04-16 03:00,Phone,Product Question,Low,Standard,Tech Specialists,4.81,26.81,72,False,False,2
+TCK-1161,2026-04-16 04:54,Email,Refund,Low,Enterprise,Tier 2 Support,0.37,33.39,72,False,False,3
+TCK-1162,2026-04-16 14:34,Web Form,Refund,Low,Standard,Tier 2 Support,1.52,80.19,72,True,False,1
+TCK-1163,2026-04-17 16:46,Email,Refund,High,Standard,Tier 2 Support,0.79,13.0,8,True,False,2
+TCK-1164,2026-04-17 18:52,Email,Refund,Low,Standard,Tier 1 Support,11.21,62.66,72,False,False,
+TCK-1165,2026-04-17 23:09,Email,Billing,Medium,Premium,Tier 1 Support,0.1,11.61,24,False,False,
+TCK-1166,2026-04-19 11:59,Phone,Billing,Medium,Premium,Tier 2 Support,3.16,25.6,24,True,False,
+TCK-1167,2026-04-20 20:15,Email,Technical,Low,Standard,Tier 1 Support,1.25,63.04,72,False,False,
+TCK-1168,2026-04-20 22:55,Web Form,Account Access,Low,Enterprise,Tech Specialists,0.62,18.14,72,False,False,3
+TCK-1169,2026-04-21 09:53,Phone,Billing,Medium,Standard,Tier 1 Support,0.25,14.42,24,False,False,5
+TCK-1170,2026-04-22 07:16,Email,Product Question,Medium,Standard,Tier 1 Support,1.05,6.75,24,False,False,5
+TCK-1171,2026-04-22 07:39,Email,Account Access,Medium,Standard,Billing Desk,4.92,5.06,24,False,False,4
+TCK-1172,2026-04-22 17:59,Email,Account Access,Medium,Standard,Tier 1 Support,2.43,15.63,24,False,False,3
+TCK-1173,2026-04-23 20:50,Chat,Billing,Medium,Standard,Tech Specialists,3.71,7.87,24,False,False,
+TCK-1174,2026-04-25 01:59,Social Media,Technical,Medium,Standard,Billing Desk,1.88,83.21,24,True,False,2
+TCK-1175,2026-04-26 12:11,Email,Billing,High,Standard,Tier 1 Support,0.69,4.42,8,False,False,4
+TCK-1176,2026-04-26 17:12,Social Media,Product Question,Urgent,Premium,Billing Desk,1.02,1.02,4,False,False,5
+TCK-1177,2026-04-29 01:22,Email,Account Access,Low,Standard,Tier 2 Support,7.32,28.53,72,False,False,
+TCK-1178,2026-05-01 11:36,Social Media,Shipping,Medium,Standard,Billing Desk,4.57,30.65,24,True,False,3
+TCK-1179,2026-05-02 02:30,Web Form,Technical,Low,Premium,Billing Desk,0.1,55.59,72,False,False,4
+TCK-1180,2026-05-02 04:20,Phone,Technical,Medium,Premium,Billing Desk,0.11,27.17,24,True,False,3
+TCK-1181,2026-05-02 23:10,Phone,Technical,Urgent,Premium,Tier 2 Support,0.48,1.77,4,False,False,
+TCK-1182,2026-05-03 02:12,Social Media,Product Question,High,Premium,Tier 1 Support,2.33,3.18,8,False,False,
+TCK-1183,2026-05-03 06:44,Email,Product Question,High,Premium,Billing Desk,1.28,2.22,8,False,False,5
+TCK-1184,2026-05-04 08:42,Email,Billing,Low,Standard,Tech Specialists,0.1,12.28,72,False,False,
+TCK-1185,2026-05-04 11:25,Email,Refund,High,Standard,Tier 2 Support,1.38,7.4,8,False,False,4
+TCK-1186,2026-05-04 12:24,Chat,Billing,Medium,Premium,Billing Desk,3.22,5.1,24,False,False,
+TCK-1187,2026-05-05 10:16,Phone,Product Question,Low,Standard,Tier 2 Support,10.72,10.72,72,False,False,3
+TCK-1188,2026-05-05 14:28,Chat,Billing,Low,Standard,Billing Desk,0.1,28.27,72,False,False,4
+TCK-1189,2026-05-07 12:53,Social Media,Technical,High,Standard,Tech Specialists,0.1,4.95,8,False,False,
+TCK-1190,2026-05-07 21:07,Email,Product Question,Urgent,Standard,Tier 1 Support,0.96,2.58,4,False,False,4
+TCK-1191,2026-05-10 00:43,Phone,Billing,High,Standard,Tier 1 Support,1.15,8.26,8,True,False,1
+TCK-1192,2026-05-13 09:26,Email,Technical,Urgent,Standard,Tier 2 Support,0.24,6.06,4,True,False,
+TCK-1193,2026-05-15 00:05,Email,Technical,High,Premium,Tier 2 Support,0.68,11.36,8,True,False,
+TCK-1194,2026-05-16 07:50,Phone,Technical,Medium,Enterprise,Tier 2 Support,1.59,26.84,24,True,False,3
+TCK-1195,2026-05-17 00:57,Web Form,Shipping,Low,Standard,Tier 1 Support,10.0,47.48,72,False,False,
+TCK-1196,2026-05-17 06:13,Chat,Product Question,Medium,Enterprise,Tier 2 Support,3.94,7.37,24,False,False,
+TCK-1197,2026-05-17 14:28,Email,Product Question,Medium,Standard,Tier 2 Support,1.36,9.52,24,False,False,3
+TCK-1198,2026-05-17 19:30,Chat,Technical,High,Enterprise,Tier 2 Support,0.6,7.34,8,False,False,
+TCK-1199,2026-05-18 09:16,Email,Account Access,Low,Enterprise,Billing Desk,2.0,17.91,72,False,False,5
+TCK-1200,2026-05-19 11:07,Web Form,Technical,Medium,Standard,Billing Desk,1.75,18.08,24,False,False,
+TCK-1201,2026-05-20 04:19,Phone,Technical,Low,Premium,Tier 2 Support,6.31,33.64,72,False,False,3
+TCK-1202,2026-05-20 05:53,Email,Billing,Low,Enterprise,Billing Desk,5.48,36.99,72,False,False,4
+TCK-1203,2026-05-20 13:33,Email,Refund,Medium,Enterprise,Tier 2 Support,4.45,13.35,24,False,False,3
+TCK-1204,2026-05-22 19:38,Email,Product Question,High,Enterprise,Tier 2 Support,0.93,2.04,8,False,False,3
+TCK-1205,2026-05-24 21:10,Web Form,Product Question,High,Standard,Tier 2 Support,1.07,2.41,8,False,False,
+TCK-1206,2026-05-24 21:17,Chat,Account Access,Medium,Standard,Tier 1 Support,1.27,6.82,24,False,False,
+TCK-1207,2026-05-25 04:39,Phone,Account Access,Low,Premium,Tier 1 Support,8.76,46.98,72,False,False,5
+TCK-1208,2026-05-25 10:07,Chat,Account Access,Medium,Premium,Tier 2 Support,9.14,9.14,24,False,False,5
+TCK-1209,2026-05-25 11:12,Chat,Account Access,Low,Premium,Tech Specialists,2.04,13.67,72,False,True,4
+TCK-1210,2026-05-25 15:03,Email,Technical,Medium,Standard,Billing Desk,2.5,30.22,24,True,False,2
+TCK-1211,2026-05-25 21:17,Web Form,Billing,High,Standard,Tier 1 Support,0.23,5.6,8,False,False,4
+TCK-1212,2026-05-25 22:15,Email,Billing,Medium,Standard,Tier 2 Support,1.81,6.69,24,False,False,
+TCK-1213,2026-05-26 10:14,Chat,Refund,Medium,Premium,Tier 1 Support,2.87,34.58,24,True,False,
+TCK-1214,2026-05-26 13:43,Phone,Account Access,Medium,Standard,Billing Desk,0.71,7.7,24,False,False,4
+TCK-1215,2026-05-27 03:30,Chat,Refund,Medium,Premium,Billing Desk,1.28,15.14,24,False,False,5
+TCK-1216,2026-05-27 03:46,Web Form,Billing,High,Premium,Tier 2 Support,3.33,5.5,8,False,False,
+TCK-1217,2026-05-27 09:23,Email,Account Access,Medium,Standard,Tier 2 Support,0.1,14.75,24,False,False,4
+TCK-1218,2026-05-27 21:48,Chat,Billing,High,Standard,Tier 1 Support,2.25,7.27,8,False,False,5
+TCK-1219,2026-05-28 15:45,Chat,Technical,Low,Standard,Tier 2 Support,14.35,28.33,72,False,False,4
+TCK-1220,2026-05-29 09:56,Chat,Billing,High,Enterprise,Tech Specialists,1.12,5.21,8,False,False,5
+TCK-1221,2026-05-29 13:40,Email,Billing,High,Premium,Billing Desk,1.08,4.82,8,False,False,5
+TCK-1222,2026-05-29 20:36,Email,Refund,Medium,Standard,Tier 2 Support,1.1,38.31,24,True,False,
+TCK-1223,2026-05-29 20:43,Email,Technical,Medium,Standard,Tier 1 Support,4.28,25.19,24,True,False,2
+TCK-1224,2026-05-30 15:17,Email,Account Access,Medium,Standard,Tier 1 Support,2.18,4.3,24,False,False,3
+TCK-1225,2026-05-30 23:29,Chat,Technical,Medium,Standard,Tier 1 Support,1.77,29.6,24,True,False,2
+TCK-1226,2026-05-31 00:04,Chat,Technical,Low,Enterprise,Tier 1 Support,2.77,132.14,72,True,False,
+TCK-1227,2026-06-01 18:33,Chat,Account Access,Medium,Premium,Tier 1 Support,2.29,23.9,24,False,False,5
+TCK-1228,2026-06-02 07:40,Chat,Billing,Medium,Standard,Tech Specialists,0.1,25.53,24,True,False,4
+TCK-1229,2026-06-02 19:39,Chat,Refund,Medium,Premium,Tier 2 Support,0.8,10.35,24,False,False,4
+TCK-1230,2026-06-03 04:35,Email,Product Question,Urgent,Standard,Tier 1 Support,0.39,3.26,4,False,False,4
+TCK-1231,2026-06-03 19:19,Chat,Shipping,Medium,Premium,Tier 1 Support,1.74,13.35,24,False,False,2
+TCK-1232,2026-06-04 03:49,Email,Technical,High,Standard,Tier 1 Support,0.63,11.95,8,True,False,
+TCK-1233,2026-06-04 04:21,Email,Billing,Medium,Premium,Billing Desk,4.46,7.89,24,False,False,4
+TCK-1234,2026-06-04 05:56,Chat,Refund,Urgent,Enterprise,Tier 1 Support,0.59,2.98,4,False,False,4
+TCK-1235,2026-06-05 10:02,Chat,Technical,Low,Standard,Billing Desk,3.8,39.83,72,False,False,5
+TCK-1236,2026-06-05 13:07,Email,Billing,Medium,Premium,Billing Desk,6.77,20.98,24,False,False,
+TCK-1237,2026-06-05 15:18,Chat,Technical,Low,Enterprise,Tier 1 Support,8.19,78.97,72,True,False,
+TCK-1238,2026-06-06 08:36,Chat,Product Question,Medium,Standard,Tier 2 Support,4.84,8.56,24,False,False,
+TCK-1239,2026-06-06 08:41,Phone,Shipping,Urgent,Standard,Tech Specialists,0.95,1.44,4,False,False,4
+TCK-1240,2026-06-06 21:00,Chat,Product Question,Low,Premium,Tier 2 Support,5.01,16.9,72,False,False,
+TCK-1241,2026-06-07 00:45,Phone,Product Question,Medium,Standard,Tier 1 Support,3.1,7.21,24,False,False,
+TCK-1242,2026-06-07 16:07,Email,Billing,Low,Standard,Tech Specialists,1.84,42.59,72,False,False,5
+TCK-1243,2026-06-08 09:50,Phone,Refund,Medium,Standard,Tech Specialists,0.37,24.74,24,True,False,3
+TCK-1244,2026-06-10 14:34,Chat,Technical,Medium,Premium,Tier 2 Support,2.68,30.4,24,True,False,
+TCK-1245,2026-06-12 01:22,Chat,Shipping,Low,Standard,Tier 2 Support,0.42,25.37,72,False,False,5
+TCK-1246,2026-06-12 16:45,Chat,Billing,Medium,Standard,Tier 1 Support,2.1,4.9,24,False,False,
+TCK-1247,2026-06-13 09:43,Chat,Refund,Medium,Premium,Billing Desk,0.11,8.22,24,False,False,3
+TCK-1248,2026-06-14 02:09,Chat,Technical,Medium,Standard,Tier 2 Support,2.15,35.83,24,True,False,3
+TCK-1249,2026-06-14 11:58,Phone,Billing,Medium,Premium,Tier 1 Support,0.33,14.02,24,False,False,4
+TCK-1250,2026-06-14 20:33,Web Form,Technical,Low,Standard,Billing Desk,2.3,38.52,72,False,False,
+TCK-1251,2026-06-15 01:02,Web Form,Billing,Medium,Enterprise,Tech Specialists,0.64,19.94,24,False,False,
+TCK-1252,2026-06-15 14:39,Chat,Billing,Medium,Premium,Billing Desk,1.33,24.74,24,True,False,4
+TCK-1253,2026-06-15 18:21,Chat,Shipping,Low,Standard,Tier 1 Support,2.03,48.05,72,False,False,4
+TCK-1254,2026-06-16 05:19,Phone,Technical,Medium,Premium,Tier 1 Support,0.25,22.08,24,False,False,3
+TCK-1255,2026-06-16 06:27,Email,Refund,Medium,Standard,Tech Specialists,0.23,13.72,24,False,False,3
+TCK-1256,2026-06-16 14:48,Social Media,Technical,Medium,Standard,Tech Specialists,0.12,18.61,24,False,False,
+TCK-1257,2026-06-16 17:55,Chat,Shipping,High,Standard,Tier 2 Support,0.74,12.2,8,True,False,4
+TCK-1258,2026-06-16 20:20,Email,Technical,Medium,Premium,Tier 2 Support,0.17,22.86,24,False,False,4
+TCK-1259,2026-06-18 04:05,Email,Shipping,High,Standard,Tier 2 Support,0.41,8.24,8,True,False,4
+TCK-1260,2026-06-18 08:48,Social Media,Account Access,High,Standard,Tier 2 Support,0.38,6.4,8,False,False,
+TCK-1261,2026-06-18 14:35,Email,Account Access,Medium,Standard,Tier 1 Support,0.88,6.95,24,False,False,5
+TCK-1262,2026-06-19 06:54,Email,Refund,Medium,Standard,Tier 1 Support,1.64,30.67,24,True,False,
+TCK-1263,2026-06-20 21:42,Email,Technical,Low,Standard,Tier 1 Support,1.08,56.76,72,False,False,5
+TCK-1264,2026-06-21 12:20,Email,Billing,High,Standard,Billing Desk,0.48,1.93,8,False,False,5
+TCK-1265,2026-06-22 18:42,Email,Shipping,High,Standard,Tier 1 Support,3.04,3.04,8,False,False,
+TCK-1266,2026-06-23 09:12,Phone,Product Question,Low,Standard,Tier 1 Support,7.37,16.39,72,False,False,4
+TCK-1267,2026-06-23 12:00,Email,Billing,High,Premium,Tier 2 Support,2.57,6.86,8,False,False,
+TCK-1268,2026-06-25 07:37,Social Media,Technical,High,Standard,Tier 1 Support,0.55,11.37,8,True,False,1
+TCK-1269,2026-06-26 17:54,Social Media,Product Question,High,Premium,Tier 1 Support,0.29,4.69,8,False,False,
+TCK-1270,2026-06-27 12:59,Chat,Shipping,Medium,Standard,Tier 2 Support,1.44,33.35,24,True,False,
+TCK-1271,2026-06-30 13:37,Email,Refund,Low,Standard,Tier 1 Support,1.84,31.73,72,False,False,
+TCK-1272,2026-06-30 18:16,Chat,Account Access,Low,Standard,Tier 2 Support,8.01,22.4,72,False,False,4
+TCK-1273,2026-07-01 11:40,Email,Shipping,Medium,Standard,Tech Specialists,4.4,14.13,24,False,False,
+TCK-1274,2026-07-01 15:04,Chat,Technical,High,Standard,Tier 1 Support,0.97,7.75,8,False,False,
+TCK-1275,2026-07-02 00:11,Web Form,Refund,Medium,Premium,Tech Specialists,1.36,14.75,24,False,False,4
+TCK-1276,2026-07-02 02:03,Web Form,Technical,Medium,Standard,Tech Specialists,1.08,8.18,24,False,False,5
+TCK-1277,2026-07-02 02:52,Phone,Shipping,High,Standard,Billing Desk,0.81,12.45,8,True,False,
+TCK-1278,2026-07-04 08:12,Email,Technical,High,Standard,Tier 2 Support,0.17,5.96,8,False,False,5
+TCK-1279,2026-07-04 11:51,Phone,Account Access,Medium,Standard,Tier 2 Support,4.79,22.0,24,False,False,
+TCK-1280,2026-07-04 16:14,Phone,Shipping,High,Standard,Tier 2 Support,0.37,5.85,8,False,False,
+TCK-1281,2026-07-04 18:22,Chat,Account Access,Medium,Standard,Billing Desk,0.69,15.56,24,False,False,5
+TCK-1282,2026-07-04 21:08,Chat,Refund,Medium,Standard,Tier 1 Support,6.83,21.32,24,False,False,3
+TCK-1283,2026-07-05 00:43,Email,Technical,Urgent,Standard,Tech Specialists,1.3,3.55,4,False,False,4
+TCK-1284,2026-07-05 11:48,Email,Shipping,Medium,Premium,Tier 2 Support,2.71,10.66,24,False,False,3
+TCK-1285,2026-07-06 05:11,Chat,Technical,Low,Enterprise,Billing Desk,0.87,48.43,72,False,False,
+TCK-1286,2026-07-07 23:28,Email,Technical,Medium,Standard,Tier 1 Support,2.06,29.08,24,True,False,5
+TCK-1287,2026-07-08 05:22,Email,Technical,Low,Premium,Tier 1 Support,4.1,45.53,72,False,False,4
+TCK-1288,2026-07-08 06:27,Social Media,Billing,Medium,Premium,Tier 2 Support,0.37,11.91,24,False,True,
+TCK-1289,2026-07-08 21:43,Web Form,Billing,Low,Standard,Tier 2 Support,0.56,24.62,72,False,False,5
+TCK-1290,2026-07-09 09:22,Chat,Shipping,High,Premium,Tier 2 Support,0.2,16.72,8,True,False,
+TCK-1291,2026-07-10 09:15,Social Media,Shipping,Medium,Premium,Tier 1 Support,1.66,17.75,24,False,False,4
+TCK-1292,2026-07-11 08:12,Web Form,Shipping,High,Enterprise,Tier 1 Support,0.14,13.49,8,True,False,3
+TCK-1293,2026-07-12 21:07,Email,Billing,Medium,Enterprise,Tier 2 Support,0.43,9.81,24,False,False,4
+TCK-1294,2026-07-13 11:50,Chat,Technical,Medium,Standard,Tier 1 Support,1.0,28.32,24,True,False,
+TCK-1295,2026-07-13 12:17,Chat,Billing,High,Standard,Tech Specialists,0.67,2.65,8,False,False,
+TCK-1296,2026-07-14 12:06,Email,Product Question,Low,Standard,Tier 1 Support,4.7,21.2,72,False,False,
+TCK-1297,2026-07-15 16:27,Phone,Product Question,Medium,Standard,Tier 1 Support,0.42,11.08,24,False,False,
+TCK-1298,2026-07-16 18:35,Chat,Technical,High,Standard,Tier 1 Support,2.86,22.05,8,True,False,
+TCK-1299,2026-07-18 11:34,Chat,Shipping,High,Enterprise,Tier 2 Support,0.34,5.58,8,False,False,
+TCK-1300,2026-07-18 18:42,Email,Billing,Medium,Standard,Tier 2 Support,2.62,23.49,24,False,False,5
+TCK-1301,2026-07-19 14:16,Email,Technical,Medium,Standard,Tier 2 Support,0.1,25.22,24,True,False,
+TCK-1302,2026-07-20 17:52,Web Form,Billing,Medium,Premium,Tech Specialists,1.27,23.3,24,False,False,
+TCK-1303,2026-07-20 20:01,Email,Technical,High,Standard,Tier 1 Support,0.35,10.52,8,True,False,
+TCK-1304,2026-07-21 19:16,Email,Shipping,Low,Standard,Billing Desk,6.39,116.1,72,True,False,1
+TCK-1305,2026-07-22 04:42,Email,Refund,Low,Enterprise,Tier 1 Support,9.06,38.37,72,False,False,4
+TCK-1306,2026-07-23 22:42,Chat,Billing,Medium,Standard,Tier 1 Support,2.19,11.9,24,False,False,
+TCK-1307,2026-07-24 16:13,Chat,Account Access,Medium,Standard,Tier 2 Support,5.12,5.12,24,False,False,4
+TCK-1308,2026-07-27 01:54,Chat,Shipping,Low,Standard,Tier 1 Support,0.48,135.65,72,True,False,3
+TCK-1309,2026-07-28 21:27,Email,Refund,Low,Enterprise,Tier 2 Support,3.8,51.77,72,False,False,
+TCK-1310,2026-07-29 08:55,Email,Account Access,Medium,Standard,Billing Desk,0.98,8.43,24,False,False,4
+TCK-1311,2026-07-29 17:04,Social Media,Technical,Low,Standard,Billing Desk,3.45,94.73,72,True,False,3
+TCK-1312,2026-07-29 21:13,Chat,Shipping,Low,Standard,Tier 2 Support,0.99,48.57,72,False,False,4
+TCK-1313,2026-07-30 08:15,Chat,Technical,Low,Standard,Tier 2 Support,6.09,117.73,72,True,False,1
+TCK-1314,2026-07-31 02:43,Phone,Refund,Medium,Enterprise,Tier 1 Support,2.86,9.25,24,False,False,
+TCK-1315,2026-07-31 05:20,Phone,Technical,High,Standard,Tier 1 Support,0.45,9.58,8,True,False,
+TCK-1316,2026-07-31 08:40,Email,Shipping,Urgent,Enterprise,Tier 1 Support,0.11,2.73,4,False,False,
+TCK-1317,2026-07-31 09:34,Chat,Billing,Medium,Standard,Billing Desk,1.53,5.76,24,False,False,
+TCK-1318,2026-08-01 01:00,Chat,Technical,Medium,Standard,Tech Specialists,1.83,27.07,24,True,False,
+TCK-1319,2026-08-03 09:46,Email,Product Question,Medium,Premium,Tier 1 Support,1.86,8.93,24,False,False,4
+TCK-1320,2026-08-05 09:34,Social Media,Account Access,Medium,Standard,Tier 2 Support,1.75,12.3,24,False,False,
+TCK-1321,2026-08-06 22:11,Chat,Technical,Medium,Standard,Billing Desk,0.38,60.73,24,True,False,1
+TCK-1322,2026-08-06 23:20,Phone,Refund,Low,Premium,Billing Desk,3.63,39.92,72,False,False,4
+TCK-1323,2026-08-08 14:06,Social Media,Product Question,High,Standard,Tier 2 Support,0.61,2.68,8,False,False,
+TCK-1324,2026-08-08 23:30,Chat,Technical,High,Standard,Tier 2 Support,2.21,8.54,8,True,False,
+TCK-1325,2026-08-09 07:59,Web Form,Account Access,Low,Enterprise,Billing Desk,0.1,33.4,72,False,False,5
+TCK-1326,2026-08-09 10:02,Chat,Account Access,Low,Standard,Tech Specialists,0.5,15.62,72,False,False,
+TCK-1327,2026-08-09 17:36,Social Media,Shipping,Low,Standard,Tier 1 Support,2.36,35.77,72,False,False,4
+TCK-1328,2026-08-09 21:04,Email,Technical,Low,Standard,Tech Specialists,3.57,69.52,72,False,False,5
+TCK-1329,2026-08-09 23:10,Chat,Technical,Low,Standard,Tier 1 Support,2.94,76.84,72,True,False,3
+TCK-1330,2026-08-10 05:11,Chat,Refund,Medium,Standard,Billing Desk,2.47,7.25,24,False,False,3
+TCK-1331,2026-08-10 09:29,Email,Refund,Medium,Premium,Tier 1 Support,0.57,12.58,24,False,False,4
+TCK-1332,2026-08-10 18:34,Chat,Product Question,High,Standard,Tier 1 Support,0.49,8.49,8,True,False,3
+TCK-1333,2026-08-11 13:52,Web Form,Refund,Medium,Premium,Tier 1 Support,1.16,26.17,24,True,False,2
+TCK-1334,2026-08-12 01:09,Chat,Shipping,Low,Standard,Tier 2 Support,4.73,25.29,72,False,False,5
+TCK-1335,2026-08-12 11:37,Email,Product Question,Medium,Standard,Tier 1 Support,5.01,9.34,24,False,False,
+TCK-1336,2026-08-12 20:32,Email,Product Question,Medium,Standard,Tier 1 Support,2.19,10.14,24,False,False,
+TCK-1337,2026-08-14 15:50,Email,Account Access,High,Premium,Tier 2 Support,0.1,5.26,8,False,False,
+TCK-1338,2026-08-14 16:12,Email,Technical,High,Standard,Tier 2 Support,0.55,4.4,8,False,False,5
+TCK-1339,2026-08-14 17:55,Web Form,Technical,High,Standard,Billing Desk,0.8,6.16,8,False,False,
+TCK-1340,2026-08-16 06:30,Chat,Shipping,Urgent,Premium,Tech Specialists,0.1,2.99,4,False,False,
+TCK-1341,2026-08-16 10:55,Email,Technical,Low,Standard,Billing Desk,0.85,51.63,72,False,False,5
+TCK-1342,2026-08-16 16:08,Chat,Technical,Medium,Standard,Tier 1 Support,1.66,32.6,24,True,False,2
+TCK-1343,2026-08-17 14:20,Email,Account Access,Low,Enterprise,Tier 1 Support,2.34,14.78,72,False,False,3
+TCK-1344,2026-08-20 04:32,Email,Technical,Medium,Standard,Tech Specialists,3.62,19.73,24,False,False,5
+TCK-1345,2026-08-20 20:59,Phone,Billing,High,Standard,Tier 1 Support,1.53,11.77,8,True,False,3
+TCK-1346,2026-08-21 00:35,Chat,Product Question,High,Standard,Tier 2 Support,2.2,4.03,8,False,False,4
+TCK-1347,2026-08-21 05:21,Web Form,Product Question,Low,Standard,Tech Specialists,0.63,18.4,72,False,False,3
+TCK-1348,2026-08-22 00:03,Chat,Billing,High,Standard,Tech Specialists,1.59,4.6,8,False,False,
+TCK-1349,2026-08-22 04:31,Chat,Billing,Low,Premium,Tier 2 Support,0.54,22.25,72,False,True,3
+TCK-1350,2026-08-22 06:34,Phone,Technical,High,Standard,Billing Desk,0.13,8.71,8,True,False,4
+TCK-1351,2026-08-23 10:37,Web Form,Product Question,Medium,Premium,Tier 2 Support,0.69,13.33,24,False,False,
+TCK-1352,2026-08-23 19:40,Phone,Product Question,Low,Enterprise,Billing Desk,0.71,17.4,72,False,False,5
+TCK-1353,2026-08-27 05:32,Web Form,Billing,High,Premium,Tier 1 Support,1.31,4.82,8,False,False,4
+TCK-1354,2026-08-27 17:23,Phone,Product Question,High,Premium,Tier 1 Support,0.1,3.46,8,False,False,3
+TCK-1355,2026-08-27 18:43,Social Media,Billing,Low,Premium,Tier 2 Support,6.36,35.46,72,False,False,4
+TCK-1356,2026-08-27 22:04,Email,Technical,High,Enterprise,Tier 1 Support,0.35,7.76,8,False,False,2
+TCK-1357,2026-08-28 13:56,Phone,Refund,Medium,Standard,Billing Desk,3.23,22.64,24,False,False,4
+TCK-1358,2026-08-28 17:39,Chat,Billing,Medium,Standard,Tier 1 Support,1.44,21.26,24,False,False,4
+TCK-1359,2026-08-29 07:09,Chat,Billing,High,Standard,Tech Specialists,1.07,7.16,8,False,False,
+TCK-1360,2026-08-29 13:05,Phone,Technical,Low,Standard,Billing Desk,0.23,102.47,72,True,True,
+TCK-1361,2026-08-29 20:47,Web Form,Account Access,Low,Standard,Tier 2 Support,5.78,35.5,72,False,False,5
+TCK-1362,2026-08-31 02:08,Web Form,Refund,Medium,Premium,Billing Desk,0.88,11.95,24,False,False,5
+TCK-1363,2026-09-01 04:31,Email,Refund,Low,Standard,Tier 1 Support,0.66,37.4,72,False,False,5
+TCK-1364,2026-09-03 00:07,Phone,Billing,High,Enterprise,Tier 2 Support,0.41,4.44,8,False,False,
+TCK-1365,2026-09-03 07:02,Phone,Billing,Urgent,Standard,Tier 1 Support,0.26,2.94,4,False,False,
+TCK-1366,2026-09-03 09:27,Email,Product Question,Medium,Standard,Tech Specialists,0.6,4.03,24,False,False,3
+TCK-1367,2026-09-03 20:41,Email,Technical,Low,Standard,Billing Desk,2.96,44.27,72,False,False,5
+TCK-1368,2026-09-04 01:57,Email,Product Question,Urgent,Standard,Tech Specialists,0.84,1.16,4,False,False,4
+TCK-1369,2026-09-05 13:03,Phone,Shipping,High,Standard,Tech Specialists,0.58,3.9,8,False,True,
+TCK-1370,2026-09-06 00:08,Chat,Billing,Medium,Standard,Tech Specialists,0.34,9.72,24,False,False,
+TCK-1371,2026-09-06 15:56,Web Form,Product Question,Low,Standard,Tier 1 Support,2.18,44.05,72,False,False,4
+TCK-1372,2026-09-06 16:20,Chat,Billing,High,Standard,Tech Specialists,0.37,5.25,8,False,False,3
+TCK-1373,2026-09-07 06:52,Web Form,Technical,Medium,Standard,Tier 2 Support,0.21,57.48,24,True,False,3
+TCK-1374,2026-09-07 08:37,Chat,Account Access,Medium,Standard,Tier 2 Support,0.48,9.52,24,False,False,
+TCK-1375,2026-09-08 20:48,Phone,Account Access,Medium,Standard,Tier 2 Support,0.94,7.74,24,False,False,
+TCK-1376,2026-09-10 05:50,Email,Shipping,High,Standard,Tier 1 Support,0.88,7.93,8,False,False,5
+TCK-1377,2026-09-10 10:38,Chat,Shipping,High,Standard,Tier 1 Support,2.0,8.89,8,True,False,4
+TCK-1378,2026-09-10 14:05,Social Media,Refund,Medium,Standard,Tier 1 Support,0.1,26.57,24,True,False,2
+TCK-1379,2026-09-11 01:06,Web Form,Refund,Medium,Standard,Tier 1 Support,0.39,55.6,24,True,False,3
+TCK-1380,2026-09-11 11:01,Social Media,Account Access,Low,Premium,Tier 2 Support,1.12,15.5,72,False,True,
+TCK-1381,2026-09-12 11:43,Email,Billing,Medium,Enterprise,Tech Specialists,3.35,14.01,24,False,False,5
+TCK-1382,2026-09-12 17:52,Chat,Shipping,Medium,Enterprise,Tier 2 Support,1.45,12.94,24,False,False,
+TCK-1383,2026-09-12 19:03,Email,Refund,Low,Standard,Tier 2 Support,1.4,20.77,72,False,False,5
+TCK-1384,2026-09-13 03:22,Email,Technical,Medium,Standard,Tier 2 Support,0.98,26.74,24,True,False,2
+TCK-1385,2026-09-13 16:36,Phone,Technical,Medium,Standard,Tier 2 Support,1.51,33.43,24,True,False,3
+TCK-1386,2026-09-13 23:01,Phone,Technical,Low,Premium,Tier 1 Support,1.07,44.06,72,False,False,4
+TCK-1387,2026-09-14 22:14,Phone,Billing,High,Premium,Billing Desk,1.7,5.98,8,False,False,4
+TCK-1388,2026-09-15 01:55,Social Media,Shipping,Medium,Premium,Tier 1 Support,3.12,8.5,24,False,False,
+TCK-1389,2026-09-15 17:27,Phone,Technical,Low,Premium,Billing Desk,2.93,30.65,72,False,False,4
+TCK-1390,2026-09-16 21:01,Social Media,Product Question,High,Standard,Billing Desk,2.46,5.77,8,False,False,4
+TCK-1391,2026-09-17 04:50,Email,Product Question,Medium,Premium,Tier 2 Support,0.1,6.13,24,False,False,3
+TCK-1392,2026-09-17 07:46,Email,Product Question,High,Premium,Tech Specialists,1.75,1.75,8,False,False,5
+TCK-1393,2026-09-17 20:40,Chat,Technical,High,Standard,Tier 1 Support,4.34,11.97,8,True,False,
+TCK-1394,2026-09-17 23:35,Social Media,Technical,Medium,Enterprise,Tech Specialists,0.34,11.29,24,False,False,
+TCK-1395,2026-09-18 06:17,Email,Shipping,High,Standard,Billing Desk,0.33,5.34,8,False,False,4
+TCK-1396,2026-09-18 15:37,Chat,Product Question,Low,Enterprise,Billing Desk,2.2,25.61,72,False,False,
+TCK-1397,2026-09-19 00:54,Phone,Account Access,Low,Premium,Billing Desk,0.46,14.94,72,False,False,
+TCK-1398,2026-09-19 07:49,Email,Product Question,Low,Standard,Billing Desk,3.76,14.37,72,False,False,
+TCK-1399,2026-09-19 18:13,Chat,Billing,High,Premium,Tech Specialists,0.24,5.14,8,False,False,4
+TCK-1400,2026-09-20 00:47,Web Form,Product Question,High,Standard,Tier 2 Support,0.99,5.01,8,False,False,5
+TCK-1401,2026-09-20 01:05,Phone,Billing,High,Premium,Billing Desk,0.76,10.47,8,True,False,2
+TCK-1402,2026-09-20 17:44,Email,Billing,High,Premium,Billing Desk,0.65,4.45,8,False,False,
+TCK-1403,2026-09-22 05:31,Social Media,Account Access,Low,Premium,Tier 2 Support,0.69,34.58,72,False,False,
+TCK-1404,2026-09-22 16:56,Email,Billing,Medium,Premium,Tech Specialists,0.89,7.87,24,False,False,4
+TCK-1405,2026-09-22 23:04,Social Media,Billing,High,Standard,Tier 1 Support,1.52,16.38,8,True,False,4
+TCK-1406,2026-09-23 08:09,Email,Billing,Low,Standard,Tier 2 Support,7.57,19.45,72,False,False,
+TCK-1407,2026-09-23 08:21,Chat,Technical,Medium,Standard,Tier 1 Support,0.25,45.82,24,True,False,
+TCK-1408,2026-09-25 18:33,Chat,Product Question,Urgent,Standard,Tier 1 Support,0.1,1.61,4,False,False,4
+TCK-1409,2026-09-25 20:27,Email,Billing,High,Standard,Billing Desk,0.52,14.85,8,True,False,
+TCK-1410,2026-09-25 23:40,Web Form,Shipping,Medium,Standard,Tier 1 Support,0.22,24.11,24,True,False,2
+TCK-1411,2026-09-26 00:45,Email,Product Question,Low,Standard,Tier 1 Support,7.42,16.41,72,False,False,3
+TCK-1412,2026-09-26 22:19,Email,Billing,High,Standard,Tier 1 Support,1.96,5.69,8,False,False,4
+TCK-1413,2026-09-27 03:32,Email,Billing,Low,Premium,Tier 2 Support,5.31,46.05,72,False,False,
+TCK-1414,2026-09-27 06:49,Phone,Product Question,Low,Standard,Billing Desk,1.85,34.69,72,False,False,
+TCK-1415,2026-09-29 01:39,Social Media,Product Question,Low,Premium,Tech Specialists,0.45,16.74,72,False,False,5
+TCK-1416,2026-10-01 14:49,Web Form,Account Access,High,Standard,Tier 1 Support,0.1,5.14,8,False,False,5
+TCK-1417,2026-10-01 23:30,Email,Product Question,Urgent,Standard,Tier 2 Support,0.58,2.28,4,False,False,3
+TCK-1418,2026-10-03 01:01,Chat,Billing,Low,Standard,Tier 2 Support,4.23,34.38,72,False,False,4
+TCK-1419,2026-10-03 03:43,Email,Technical,Medium,Standard,Tier 2 Support,0.76,10.56,24,False,False,3
+TCK-1420,2026-10-03 14:25,Chat,Shipping,Medium,Standard,Tier 2 Support,2.13,9.61,24,False,False,5
+TCK-1421,2026-10-04 04:47,Web Form,Technical,Low,Standard,Tier 1 Support,3.43,72.03,72,True,True,3
+TCK-1422,2026-10-04 07:40,Phone,Product Question,High,Standard,Tier 2 Support,0.1,5.6,8,False,False,5
+TCK-1423,2026-10-04 18:15,Chat,Account Access,Low,Standard,Tier 2 Support,1.15,46.93,72,False,False,3
+TCK-1424,2026-10-05 03:25,Chat,Product Question,Low,Standard,Tier 2 Support,4.78,27.61,72,False,False,
+TCK-1425,2026-10-05 06:45,Web Form,Technical,Medium,Standard,Tier 2 Support,1.34,21.51,24,False,False,5
+TCK-1426,2026-10-05 07:13,Chat,Technical,Medium,Premium,Billing Desk,3.59,29.41,24,True,False,
+TCK-1427,2026-10-07 15:16,Email,Billing,Low,Standard,Billing Desk,1.95,26.67,72,False,False,
+TCK-1428,2026-10-07 23:37,Chat,Billing,Medium,Enterprise,Tier 1 Support,4.98,13.33,24,False,False,5
+TCK-1429,2026-10-08 06:48,Email,Product Question,Medium,Premium,Billing Desk,3.32,5.8,24,False,False,3
+TCK-1430,2026-10-09 14:22,Email,Billing,Low,Enterprise,Tech Specialists,7.63,13.96,72,False,False,3
+TCK-1431,2026-10-10 01:03,Email,Billing,Medium,Premium,Tier 1 Support,1.96,19.52,24,False,False,3
+TCK-1432,2026-10-10 23:25,Chat,Billing,High,Standard,Tier 2 Support,0.1,5.87,8,False,False,5
+TCK-1433,2026-10-12 04:23,Chat,Billing,High,Standard,Tier 1 Support,0.34,9.81,8,True,False,4
+TCK-1434,2026-10-12 17:47,Email,Product Question,High,Standard,Billing Desk,3.23,4.6,8,False,False,4
+TCK-1435,2026-10-12 22:31,Chat,Technical,Medium,Premium,Tier 1 Support,0.6,28.11,24,True,True,2
+TCK-1436,2026-10-13 06:03,Web Form,Refund,Medium,Standard,Billing Desk,1.78,23.38,24,False,False,3
+TCK-1437,2026-10-13 19:27,Phone,Billing,Medium,Standard,Tier 1 Support,4.46,16.48,24,False,False,
+TCK-1438,2026-10-13 21:54,Chat,Shipping,Medium,Enterprise,Tier 2 Support,4.08,14.19,24,False,False,4
+TCK-1439,2026-10-15 19:36,Email,Technical,Low,Standard,Tech Specialists,6.3,31.16,72,False,False,4
+TCK-1440,2026-10-16 22:58,Web Form,Technical,Low,Standard,Tier 1 Support,6.73,76.53,72,True,False,
+TCK-1441,2026-10-19 05:29,Email,Product Question,High,Premium,Tech Specialists,1.35,3.89,8,False,False,4
+TCK-1442,2026-10-23 03:16,Email,Refund,Medium,Standard,Tech Specialists,2.98,10.77,24,False,False,
+TCK-1443,2026-10-23 16:00,Web Form,Product Question,Medium,Standard,Tech Specialists,1.18,6.88,24,False,False,4
+TCK-1444,2026-10-24 15:12,Chat,Billing,Medium,Premium,Tier 1 Support,2.91,12.69,24,False,False,5
+TCK-1445,2026-10-24 22:17,Phone,Technical,High,Standard,Billing Desk,0.6,7.1,8,False,False,
+TCK-1446,2026-10-25 00:09,Chat,Shipping,Low,Standard,Tier 1 Support,8.64,28.64,72,False,False,5
+TCK-1447,2026-10-25 09:49,Phone,Technical,Low,Standard,Tier 1 Support,2.45,114.54,72,True,False,4
+TCK-1448,2026-10-25 12:25,Email,Shipping,Medium,Premium,Tech Specialists,2.99,19.9,24,False,False,
+TCK-1449,2026-10-26 10:07,Email,Account Access,Low,Standard,Billing Desk,2.85,32.09,72,False,False,
+TCK-1450,2026-10-27 01:30,Email,Account Access,Low,Enterprise,Tier 2 Support,0.47,46.83,72,False,False,
+TCK-1451,2026-10-27 21:46,Email,Product Question,Medium,Premium,Tier 1 Support,6.17,9.26,24,False,False,4
+TCK-1452,2026-10-28 13:35,Social Media,Shipping,Medium,Standard,Billing Desk,0.92,60.26,24,True,False,2
+TCK-1453,2026-10-29 13:00,Email,Billing,Medium,Standard,Billing Desk,0.64,12.64,24,False,False,
+TCK-1454,2026-10-29 13:02,Chat,Billing,Low,Standard,Tier 2 Support,0.33,36.34,72,False,False,4
+TCK-1455,2026-10-30 13:22,Phone,Account Access,High,Premium,Tech Specialists,0.6,2.81,8,False,False,4
+TCK-1456,2026-11-02 00:45,Phone,Account Access,Medium,Standard,Tier 1 Support,1.1,13.91,24,False,False,
+TCK-1457,2026-11-02 13:52,Chat,Technical,Low,Standard,Tier 1 Support,9.21,94.38,72,True,False,3
+TCK-1458,2026-11-04 04:50,Chat,Technical,High,Standard,Tier 2 Support,1.35,7.7,8,False,False,5
+TCK-1459,2026-11-04 23:04,Web Form,Product Question,Low,Enterprise,Tech Specialists,0.74,32.67,72,False,False,4
+TCK-1460,2026-11-05 01:33,Phone,Product Question,Medium,Standard,Tier 1 Support,1.02,11.23,24,False,False,4
+TCK-1461,2026-11-05 12:21,Social Media,Account Access,Low,Premium,Tier 1 Support,3.57,34.15,72,False,True,
+TCK-1462,2026-11-05 14:42,Web Form,Technical,Low,Standard,Tier 1 Support,10.42,43.05,72,False,False,
+TCK-1463,2026-11-05 20:35,Phone,Technical,Medium,Enterprise,Tech Specialists,0.1,17.24,24,False,False,4
+TCK-1464,2026-11-05 21:04,Email,Account Access,Low,Standard,Tier 1 Support,1.72,28.47,72,False,False,3
+TCK-1465,2026-11-07 16:43,Chat,Technical,Medium,Standard,Tier 2 Support,0.46,14.37,24,False,False,4
+TCK-1466,2026-11-07 18:19,Email,Account Access,Medium,Enterprise,Tech Specialists,1.57,4.7,24,False,False,4
+TCK-1467,2026-11-08 03:30,Phone,Shipping,Medium,Enterprise,Tier 1 Support,1.47,52.27,24,True,False,3
+TCK-1468,2026-11-08 16:51,Web Form,Billing,Low,Standard,Tier 2 Support,5.21,28.78,72,False,False,
+TCK-1469,2026-11-08 23:00,Chat,Billing,Urgent,Standard,Tier 2 Support,0.34,1.4,4,False,False,4
+TCK-1470,2026-11-09 07:06,Chat,Billing,High,Standard,Billing Desk,0.89,4.38,8,False,False,5
+TCK-1471,2026-11-09 08:54,Email,Product Question,Medium,Standard,Tier 1 Support,1.58,9.85,24,False,False,
+TCK-1472,2026-11-09 14:34,Web Form,Shipping,Medium,Standard,Tier 2 Support,0.28,17.73,24,False,False,2
+TCK-1473,2026-11-10 02:55,Email,Billing,Medium,Premium,Tier 1 Support,0.54,21.56,24,False,False,
+TCK-1474,2026-11-12 14:16,Email,Product Question,Urgent,Standard,Billing Desk,0.16,2.44,4,False,False,5
+TCK-1475,2026-11-14 07:34,Email,Technical,Medium,Premium,Billing Desk,10.84,15.71,24,False,False,3
+TCK-1476,2026-11-14 14:33,Email,Account Access,Low,Standard,Tier 1 Support,0.45,35.25,72,False,False,
+TCK-1477,2026-11-15 05:20,Chat,Refund,Urgent,Standard,Tier 1 Support,0.1,3.16,4,False,False,5
+TCK-1478,2026-11-16 04:48,Chat,Billing,Medium,Premium,Tech Specialists,0.1,8.47,24,False,False,4
+TCK-1479,2026-11-16 13:51,Email,Billing,Low,Standard,Tier 1 Support,2.76,28.58,72,False,False,4
+TCK-1480,2026-11-16 18:35,Email,Account Access,Urgent,Premium,Tier 1 Support,0.71,1.48,4,False,False,
+TCK-1481,2026-11-17 07:29,Email,Billing,Medium,Standard,Tier 2 Support,2.58,20.34,24,False,False,5
+TCK-1482,2026-11-17 17:59,Chat,Shipping,High,Enterprise,Tier 1 Support,0.79,9.18,8,True,False,3
+TCK-1483,2026-11-18 18:07,Email,Billing,Low,Premium,Tier 1 Support,3.24,67.04,72,False,False,
+TCK-1484,2026-11-19 04:20,Phone,Billing,Medium,Premium,Tier 2 Support,1.21,12.82,24,False,False,
+TCK-1485,2026-11-19 17:39,Email,Billing,Low,Standard,Tier 1 Support,2.95,61.28,72,False,False,5
+TCK-1486,2026-11-19 18:43,Email,Technical,High,Standard,Tier 2 Support,1.15,3.67,8,False,False,3
+TCK-1487,2026-11-19 19:13,Chat,Billing,Medium,Standard,Billing Desk,9.27,20.64,24,False,False,4
+TCK-1488,2026-11-20 05:49,Chat,Billing,Low,Standard,Tier 2 Support,9.26,35.09,72,False,False,5
+TCK-1489,2026-11-20 14:50,Email,Product Question,High,Standard,Tier 1 Support,1.73,5.73,8,False,False,4
+TCK-1490,2026-11-21 01:10,Email,Technical,High,Standard,Billing Desk,2.36,10.68,8,True,False,1
+TCK-1491,2026-11-21 17:26,Social Media,Technical,Urgent,Standard,Tier 1 Support,0.1,3.46,4,False,False,4
+TCK-1492,2026-11-21 21:10,Email,Billing,Low,Standard,Billing Desk,6.99,18.35,72,False,False,3
+TCK-1493,2026-11-24 06:02,Chat,Technical,Medium,Standard,Tier 1 Support,5.09,18.29,24,False,False,
+TCK-1494,2026-11-26 13:33,Chat,Technical,Medium,Standard,Billing Desk,0.14,27.08,24,True,True,2
+TCK-1495,2026-11-27 03:07,Email,Account Access,Medium,Standard,Tier 1 Support,0.76,16.04,24,False,False,
+TCK-1496,2026-11-27 11:03,Chat,Billing,Medium,Premium,Tier 1 Support,2.82,9.08,24,False,False,
+TCK-1497,2026-11-27 13:23,Phone,Product Question,Medium,Standard,Tier 2 Support,0.61,4.86,24,False,False,2
+TCK-1498,2026-11-28 16:53,Social Media,Refund,Medium,Standard,Tier 1 Support,0.67,15.77,24,False,False,
+TCK-1499,2026-11-29 08:14,Email,Billing,Medium,Standard,Tier 1 Support,3.01,14.3,24,False,False,
