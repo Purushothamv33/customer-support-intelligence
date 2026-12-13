@@ -1,4 +1,4 @@
-"""Generate the 500-record synthetic customer support dataset.
+"""Generate the 500-record synthetic customer support dataset. 
 
 Usage:
     python generate_data.py                 # writes data/support_tickets.csv
