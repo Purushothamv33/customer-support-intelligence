@@ -1,4 +1,4 @@
-"""Machine learning: predict whether a ticket will breach its SLA.
+"""Machine learning: predict whether a ticket will breach its SLA. 
 
 Only features known at ticket creation are used, so the model can be applied
 to new tickets before they are resolved (no target leakage).
